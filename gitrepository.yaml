@@ -1,0 +1,9 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: nginx-source
+spec:
+  interval: 1m
+  url: https://github.com/YOUR-USERNAME/gitops-demo.git
+  ref:
+    branch: main
